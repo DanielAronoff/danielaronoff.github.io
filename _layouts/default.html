@@ -6,6 +6,9 @@
     {% include seo.html %}
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.asset_versions.css }}">
+    {%- unless page.url == '/cv/' %}
+    <link rel="stylesheet" href="{{ '/assets/css/refinement.css' | relative_url }}?v={{ site.asset_versions.refinement }}">
+    {%- endunless %}
   </head>
   <body class="page-{{ page.slug | default: page.title | default: 'home' | slugify }}">
     <a class="skip-link" href="#content">Skip to content</a>

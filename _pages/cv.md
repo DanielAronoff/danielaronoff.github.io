@@ -6,7 +6,7 @@ nav_title: CV
 nav_order: 3
 permalink: /cv/
 description: Download Daniel Aronoff's CV and browse linked papers, talks, slides, and project materials.
-lede: Download the current CV and browse the linked materials surfaced from it in structured form.
+lede: Download the current CV and browse the select linked materials.
 ---
 <div class="page-stack">
 <section class="cv-panel">

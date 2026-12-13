@@ -8,7 +8,7 @@
 # Runs locally only: GitHub Pages serves docs/ as static files (docs/.nojekyll),
 # so it never invokes Jekyll on this repo.
 #
-# Exposed to Liquid as site.asset_versions.css / site.asset_versions.js.
+# Exposed to Liquid under site.asset_versions.
 require "digest"
 
 module AssetVersions
@@ -17,7 +17,8 @@ module AssetVersions
   # miss any edit under _sass/.
   SOURCES = {
     "css" => ["assets/css/main.scss", "_sass/**/*.scss"],
-    "js"  => ["assets/js/main.js"],
+    "js" => ["assets/js/main.js"],
+    "refinement" => ["assets/css/refinement.css", "assets/css/fonts/*.woff2"],
   }.freeze
 
   class Generator < Jekyll::Generator
